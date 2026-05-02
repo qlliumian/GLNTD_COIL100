@@ -1,0 +1,2 @@
+# GLNTD_COIL100
+MATLAB code for GLNTD on COIL100 dataset
